@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#145da0"/>
+  <circle cx="256" cy="256" r="170" fill="#ffffff"/>
+  <path d="M256 128a128 128 0 1 0 128 128h-128z" fill="#2f81c5"/>
+  <path d="M256 256V128a128 128 0 0 1 128 128z" fill="#78b7e8"/>
+  <text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="92" font-weight="700" fill="#145da0">GPAT</text>
+</svg>
